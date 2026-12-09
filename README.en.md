@@ -2,7 +2,7 @@
 
 <h1 align="center">RemoteMate</h1>
 
-<h2 align="center"><a href="https://github.com/matcarfer/RemoteMate/releases/download/v2.1.2/RemoteMate-2.1.2.apk">⬇ Download APK</a></h2>
+<h2 align="center"><a href="https://github.com/matcarfer/RemoteMate/releases/download/v2.1.3/RemoteMate-2.1.3.apk">⬇ Download APK</a></h2>
 
 <p align="center">
   <a href="README.md">Español</a> · <b>English</b><br><br>
